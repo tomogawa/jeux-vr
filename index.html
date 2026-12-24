@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Jeux VR</title>
+<meta name="claude:search" content="Page d'accueil d'une collection de dix jeux en réalité virtuelle WebXR pour Meta Quest 3 : de grandes tuiles colorées à viser avec la manette pour lancer chaque jeu. Lanceur, menu de jeux VR.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08070d;--ink:#f3f1f8;--dim:#a9a5bd}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:40px 24px 8px;max-width:1240px;margin:0 auto}
+h1{font:800 clamp(44px,8vw,88px)/.95 Archivo;font-stretch:112%;margin:0}
+h1 span{background:linear-gradient(90deg,#ff2fa8,#2fd8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--dim);max-width:60ch;margin:12px 0 0;font-size:18px}
+main{max-width:1240px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+a.g{display:flex;flex-direction:column;justify-content:flex-end;min-height:210px;padding:22px;border-radius:20px;color:#fff;text-decoration:none;background:var(--c);position:relative;overflow:hidden;transition:transform .15s}
+a.g::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.18),transparent 45%,rgba(0,0,0,.45))}
+a.g:hover,a.g:focus-visible{transform:scale(1.03);outline:4px solid #fff;outline-offset:3px}
+a.g b{position:relative;font:800 34px/1 Archivo;font-stretch:112%}
+a.g span{position:relative;margin-top:8px;font-size:16px;opacity:.92}
+a.g i{position:absolute;top:18px;right:20px;font-style:normal;font-size:13px;font-weight:600;background:rgba(0,0,0,.35);padding:4px 10px;border-radius:99px}
+footer{max-width:1240px;margin:0 auto;padding:8px 24px 40px;color:var(--dim);font-size:15px}
+</style>
+<header>
+  <h1>JEUX <span>VR</span></h1>
+  <p>Ouvre cette page dans le navigateur du Meta Quest 3, vise un jeu avec la manette et appuie sur la gâchette. Chaque jeu se lance ensuite avec « Entrer en VR ».</p>
+</header>
+<main id="list"></main>
+<footer>Tous les jeux fonctionnent aussi sur ordinateur (bouton « Jouer sur ordinateur ») pour essayer ou tester.</footer>
+<script>
+{
+const G=[
+ ['stase.html','STASE','Le temps n\'avance que si tu bouges','#c8341c','VR · salon'],
+ ['lames.html','Lames Néon','Tranche les cubes au rythme','linear-gradient(135deg,#ff2fa8,#2fd8ff)','VR'],
+ ['echo.html','Écho','Tir sur le temps de la musique','#7b3fd6','VR'],
+ ['rembobine.html','Rembobine','Boucles de 10 s et clones','#139c86','VR'],
+ ['parade.html','Parade','Duel à l\'épée et parades','#b7801c','VR'],
+ ['ballet.html','Bullet Ballet','Danse entre les balles','#d63a9d','VR'],
+ ['archer.html','Archer des tours','Défends le château à l\'arc','#3c78a8','VR'],
+ ['ricochet.html','Ricochet','Casse-briques en 3D','#159a6a','VR'],
+ ['chute.html','Chute libre','Tombe dans une tour sans fond','#c85a22','VR'],
+ ['drone.html','Drone de salon','Pilote un drone dans ta pièce','#1f8a72','salon · VR'],
+];
+document.getElementById('list').innerHTML=G.map(([h,n,d,c,t])=>`<a class="g" href="${h}" style="--c:${c}"><i>${t}</i><b>${n}</b><span>${d}</span></a>`).join('');
+}
+</script>
+</body>
+</html>
