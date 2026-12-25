@@ -39,9 +39,9 @@ stase.html          fichier autonome, à modifier directement
 lames.html          fichier autonome, à modifier directement
 archer.html         fichier autonome, à modifier directement
 drone.html          fichier autonome, à modifier directement
-echo.html  rembobine.html  parade.html  chute.html  ricochet.html  ballet.html
+echo.html  rembobine.html  parade.html  chute.html  ricochet.html  ballet.html  runes.html
                     GÉNÉRÉS : ne pas les modifier à la main
-src/kit.js          moteur commun des 6 jeux générés (XR, mains, menus 3D, audio, mode ordinateur)
+src/kit.js          moteur commun des 7 jeux générés (XR, mains, menus 3D, audio, mode ordinateur)
 src/games/<id>.js   code de chaque jeu généré
 src/games/<id>.json page d'accueil du jeu (titre, couleurs, textes, illustration SVG)
 src/build.py        assemble kit + jeu -> <id>.html à la racine
@@ -51,7 +51,7 @@ tools/smoke_test.py test automatique sur ordinateur
 Pour reconstruire après une modification dans `src/` :
 
 ```bash
-python3 src/build.py            # les 6 jeux
+python3 src/build.py            # les 7 jeux
 python3 src/build.py parade     # un seul
 ```
 
@@ -99,6 +99,8 @@ Le test ouvre chaque jeu, lance le mode ordinateur, attend quelques secondes et 
 | Parade | taille de la zone de parade, vitesse d'une parade parfaite | `swept(...,.05)`, `h.speed>1.1` dans `parried` |
 | Chute libre | pilotage par inclinaison du corps et des bras | `update`, bloc `if(mode==='vr')` |
 | Ricochet | orientation des boucliers sur la manette | création des boucliers (`h.grip.add(s)`), `paddle()` |
+| Mage des runes | tolérance du tracé, taille minimale d'une rune, visée assistée | `recognise()` (`.42`, `.07`), `cast()` (angles passés à `aimed`) |
+| Mage des runes | distances et tailles en mode salon, fréquence des tirs ennemis | `setup()` (`F`, `FS`), `TYPES` (`every`) |
 | Bullet Ballet | sensibilité du temps au mouvement | `update`, calcul de `m` et `target` |
 
 ## Idées pour la suite
@@ -106,7 +108,6 @@ Le test ouvre chaque jeu, lance le mode ordinateur, attend quelques secondes et 
 Ces idées ont déjà été proposées et appréciées. Il n'y a pas d'ordre imposé, mais les jeux dynamiques sont prioritaires.
 
 - **Nouveaux jeux** :
-  - Mage des runes : dessiner des symboles dans l'air pour lancer des sorts ;
   - Funambule : planche entre deux gratte-ciel ;
   - Ball-trap ;
   - Chef pressé ;

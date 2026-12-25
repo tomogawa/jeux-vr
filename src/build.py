@@ -79,5 +79,5 @@ def build(gid):
     dest = ROOT.parent/f'{gid}.html'
     dest.write_text(out, encoding='utf-8')
     print('built', gid, len(out))
-ALL = ['echo','rembobine','parade','chute','ricochet','ballet']
+ALL = ['echo','rembobine','parade','chute','ricochet','ballet','runes']
 for g in (sys.argv[1:] or ALL): build(g)

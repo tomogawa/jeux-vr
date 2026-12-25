@@ -1,11 +1,12 @@
 # Jeux VR pour Meta Quest 3
 
-Dix jeux WebXR originaux, chacun dans un seul fichier HTML, jouables dans le navigateur du Quest 3 sans installation.
+Onze jeux WebXR originaux, chacun dans un seul fichier HTML, jouables dans le navigateur du Quest 3 sans installation.
 
 | Fichier | Jeu | Principe |
 |---|---|---|
 | `stase.html` | STASE | Le temps n'avance que si tu bouges (18 niveaux + infini, mode salon) |
 | `lames.html` | Lames Néon | Jeu de rythme à deux sabres, 5 musiques générées + tes MP3 |
+| `runes.html` | Mage des runes | Trace des symboles dans l'air pour lancer des sorts (12 niveaux + infini, mode salon) |
 | `echo.html` | Écho | Tir rythmique : un tir sur le temps fait double dégâts |
 | `rembobine.html` | Rembobine | Boucles de 10 s, ton écho rejoue tes gestes |
 | `parade.html` | Parade | Duel à l'épée, parade parfaite = ralenti |
